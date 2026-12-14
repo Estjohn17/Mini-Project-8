@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d12">
+  <title>Film Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <h1>🎬 Film Tracker</h1>
+      <p>Films in your list: <span id="film-count">0</span></p>
+    </header>
+
+    <section aria-labelledby="add-heading">
+      <h2 id="add-heading">Add a film</h2>
+      <form id="film-form" class="film-form">
+        <label>
+          Film title
+          <input id="film-title" name="title" type="text" maxlength="80" placeholder="Enter a film title" required>
+        </label>
+        <label>
+          Genre
+          <select name="genre">
+            <option>Action</option>
+            <option>Animation</option>
+            <option>Comedy</option>
+            <option>Documentary</option>
+            <option>Drama</option>
+            <option>Horror</option>
+            <option>Romance</option>
+            <option>Science fiction</option>
+            <option>Thriller</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>
+          Watch status
+          <select name="status">
+            <option value="watchlist">Want to watch</option>
+            <option value="started">Started</option>
+          </select>
+        </label>
+        <button type="submit">Add film</button>
+      </form>
+      <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="library-heading">
+      <h2 id="library-heading">My films</h2>
+      <ul id="film-list" class="film-list" aria-live="polite"></ul>
+    </section>
+  </main>
+</body>
+</html>
